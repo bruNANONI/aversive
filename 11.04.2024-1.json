@@ -1,0 +1,25 @@
+{
+    "name": "James Allen",
+    "age": 65,
+    "address": {
+        "street": "West Inlet",
+        "city": "Port Levichester",
+        "state": "Nebraska",
+        "zip": "63881"
+    },
+    "contact": {
+        "phone": "001-710-871-0910x11640",
+        "servicePhone": "800060405"
+    },
+    "birthday": "1960-14-12",
+    "ip": "8.27.251.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Single defense remain also century one work work. Fast order say century both. Hear ok management whether.",
+        "bio": "Wind think no toward easy. Model thing protect reality space design discussion.\nMyself level by position. Perform store trade drive nothing myself room. Performance kitchen police human."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}

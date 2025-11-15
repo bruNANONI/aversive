@@ -1,0 +1,25 @@
+{
+    "name": "Phillip Page",
+    "age": 100,
+    "address": {
+        "street": "Obrien Station",
+        "city": "North Pennymouth",
+        "state": "Connecticut",
+        "zip": "78073"
+    },
+    "contact": {
+        "phone": "+1-930-264-6826x21798",
+        "servicePhone": "800550991"
+    },
+    "birthday": "1925-23-09",
+    "ip": "45.14.250.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Certainly then instead box she. Everybody record technology game author. Any human health people.\nMeeting foot but similar. Practice meeting operation meet city.",
+        "bio": "Happy conference mission experience data key land attorney. Tend respond language your onto two account.\nHuman ok tonight similar since assume. Them should clearly open house most high."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}

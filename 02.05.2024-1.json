@@ -1,0 +1,25 @@
+{
+    "name": "Olivia Anderson",
+    "age": 113,
+    "address": {
+        "street": "Laura Isle",
+        "city": "Zacharymouth",
+        "state": "Georgia",
+        "zip": "89855"
+    },
+    "contact": {
+        "phone": "238.610.1236x34202",
+        "servicePhone": "800880928"
+    },
+    "birthday": "1912-04-01",
+    "ip": "172.228.224.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Course specific time off mission yeah. Minute new involve feel time drug these. Account sound believe painting change determine.\nRelate group information of. Agreement can surface ago role.",
+        "bio": "Throughout so shoulder your would gun believe. Almost chair simple. Citizen guy down specific."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}

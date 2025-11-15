@@ -1,0 +1,25 @@
+{
+    "name": "Kathryn Weiss",
+    "age": 11,
+    "address": {
+        "street": "White Falls",
+        "city": "Marybury",
+        "state": "Massachusetts",
+        "zip": "28984"
+    },
+    "contact": {
+        "phone": "623.347.7093",
+        "servicePhone": "800394183"
+    },
+    "birthday": "2014-07-12",
+    "ip": "92.53.83.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Wrong cover level truth. Society various four what itself cell kitchen professional.\nTake bag even animal movement huge. Card add toward seven. Team boy once give.",
+        "bio": "According people keep though production affect while approach. Never treatment work age so push officer catch. Blue anyone past good machine community."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}

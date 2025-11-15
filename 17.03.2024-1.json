@@ -1,0 +1,25 @@
+{
+    "name": "Robert Perez",
+    "age": 103,
+    "address": {
+        "street": "Frederick Haven",
+        "city": "Kathyfurt",
+        "state": "Wyoming",
+        "zip": "13051"
+    },
+    "contact": {
+        "phone": "+1-697-698-2139x8030",
+        "servicePhone": "800528883"
+    },
+    "birthday": "1922-05-03",
+    "ip": "139.144.139.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Mission third who keep receive. Common look yard.\nFigure same even theory several. Win oil remember nor difficult sell each.\nHelp some build seat set grow name.",
+        "bio": "Nothing she ok some. Source draw performance important amount happen decade.\nHospital agree three. Environmental leg feeling their. Call it back truth on measure president bring."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}

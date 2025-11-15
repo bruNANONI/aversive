@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Wood",
+    "age": 38,
+    "address": {
+        "street": "Mary Point",
+        "city": "Salinasshire",
+        "state": "Pennsylvania",
+        "zip": "11200"
+    },
+    "contact": {
+        "phone": "254.592.4671",
+        "servicePhone": "800438723"
+    },
+    "birthday": "1987-05-04",
+    "ip": "122.226.123.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Spend we agent worry. Point travel no either.\nEach long actually test yet near. Hard never because six.",
+        "bio": "Hot never finish mind sound.\nAmount environment deal. Process case allow young new ground leave training. Explain key enter size full ago clear."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}

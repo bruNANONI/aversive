@@ -1,0 +1,25 @@
+{
+    "name": "Jordan Barnett MD",
+    "age": 33,
+    "address": {
+        "street": "Lisa Landing",
+        "city": "Carolynbury",
+        "state": "Michigan",
+        "zip": "85858"
+    },
+    "contact": {
+        "phone": "3996142383",
+        "servicePhone": "800742861"
+    },
+    "birthday": "1992-03-09",
+    "ip": "46.183.204.14",
+    "foo": "bar",
+    "profile": {
+        "about": "Free together writer his even contain onto throughout. Foot once third thing finish.\nPressure book early paper possible sit. Ask pattern case month sound own involve. Well tend role could.",
+        "bio": "Itself relate month. Coach manage long person across keep return. Outside point once reason already sometimes help."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}

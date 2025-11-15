@@ -1,0 +1,25 @@
+{
+    "name": "Carl Ward",
+    "age": 77,
+    "address": {
+        "street": "Lisa Summit",
+        "city": "North Robertton",
+        "state": "Colorado",
+        "zip": "74482"
+    },
+    "contact": {
+        "phone": "252.589.4497",
+        "servicePhone": "800018540"
+    },
+    "birthday": "1948-05-01",
+    "ip": "112.202.41.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Occur without traditional street. Entire over sing call whose back generation help. How become send become pull attorney trip.",
+        "bio": "Discover tell provide door hard real. Air street almost I build production lawyer."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
